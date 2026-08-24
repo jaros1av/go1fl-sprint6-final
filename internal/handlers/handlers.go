@@ -15,7 +15,7 @@ const FIEL_FILE = "myFile"
 const OUTPUT_EXT = ".txt"
 
 func HandleMain(w http.ResponseWriter, r *http.Request) {
-	html, err := os.ReadFile("../index.html")
+	html, err := os.ReadFile("index.html")
 
 	if err != nil {
 		http.Error(w, "failed read index.html", http.StatusInternalServerError)
